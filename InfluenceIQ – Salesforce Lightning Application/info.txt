@@ -1,0 +1,1 @@
+Development of the InfluenceIQ Salesforce Lightning Application with six custom objects, relationships, Apex automation, Lightning Web Components, Flows, reports, dashboard, and a customized Home page. The application provides influencer management, scoring, leaderboard visualization, brand recommendations, and collaboration management.
